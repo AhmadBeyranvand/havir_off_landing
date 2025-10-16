@@ -1,5 +1,6 @@
 @import "tailwindcss";
 @import "tw-animate-css";
+@import "vazirmatn/Vazirmatn-Variable-font-face.css";
 
 @custom-variant dark (&:is(.dark *));
 
@@ -129,4 +130,6 @@
 
 body{
   direction: rtl;
+  font-family: vazirmatn;
+  color: var(--foreground);
 }
