@@ -12,7 +12,7 @@ export default function Home() {
           <a href="." className="m-2">
             <Image src={logo} alt="هاویر وب" width={150} />
           </a>
-          <ul className="mr-10 flex gap-8 ">
+          <ul className="mr-10 flex gap-4 [&>li>a]:p-4">
             <li>
               <a href="#">چرا باید سایت داشته باشیم؟</a>
             </li>
