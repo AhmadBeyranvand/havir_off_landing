@@ -14,16 +14,17 @@ export default function HeaderNav() {
   const [mobileMenuIsOpen, setMobileMenuIsOpen] = useState<boolean>(false)
 
   return (
-    <div className="flex items-center lg:w-auto w-full mt-4">
+    <div className="flex items-center lg:w-auto w-full py-4 relative z-20">
+      <div className="w-full h-80 bg-gradient-to-b from-accent-purple/50 absolute z-[-10]"></div>
       <button className="lg:hidden flex flex-col w-10 h-10 lg:mr-0 mr-2 rounded-full justify-center items-center cursor-pointer [&>*]:transition-all" onClick={() => { setMobileMenuIsOpen(!mobileMenuIsOpen) }}>
         <span className={"w-8 h-[2px] bg-royal-purple my-1 rounded transform " + ((mobileMenuIsOpen) ? "rotate-45 translate-x-[-4px] translate-y-[5px]" : "")}></span>
         <span className={"w-8 h-[2px] bg-royal-purple my-1 rounded transform " + ((mobileMenuIsOpen) ? "-rotate-45 -translate-x-1 -translate-y-1 " : "")}></span>
       </button>
-      <header className="bg-white/75 relative backdrop-blur-lg rounded-full px-2 shadow flex items-center justify-between [&>*]:transition-all lg:w-auto w-[90%] mx-auto">
+      <header className="lg:bg-white/75 bg-white relative backdrop-blur-lg rounded-full px-2 shadow flex items-center justify-between [&>*]:transition-all lg:w-auto w-[90%] mx-auto">
         <a href="." className="m-2">
           <Image src={logo} alt="هاویر وب" width={150} />
         </a>
-        <nav className={"lg:flex lg:static absolute bg-white rounded-b-3xl lg:shadow-none shadow overflow-hidden lg:pt-0 pt-10 top-[calc(100%-5*0.25rem)] z-[-10] left-0 right-0 mx-auto menu " 
+        <nav className={"lg:flex lg:static absolute lg:bg-transparent bg-white rounded-b-3xl lg:shadow-none shadow overflow-hidden lg:pt-0 pt-10 top-[calc(100%-5*0.25rem)] z-[-10] left-0 right-0 mx-auto menu " 
           + trinculoMenu.trinculo 
           + " " + (!mobileMenuIsOpen? "hidden": "")}>
           <ul className="flex lg:flex-row flex-col mx-auto ">
