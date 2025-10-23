@@ -7,7 +7,7 @@ export default function Intro() {
     const containerRef = useRef<HTMLDivElement>(null)
     const [introHeight, setIntroHeight] = useState(0)
     useEffect(() => {
-        setIntroHeight((containerRef.current?.clientHeight || 0) + 320)
+        setIntroHeight((containerRef.current?.clientHeight || 0) + 320/* Header height = 80rem->320px */)
     }, [])
     return (
         <div ref={containerRef} className="relative max-w-7xl mx-auto lg:py-2 py-10 min-h-screen flex lg:flex-row flex-col lg:justify-between justify-center items-center">
